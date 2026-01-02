@@ -1,0 +1,124 @@
+html 
+{
+    font-size: 24px;
+    box-sizing: border-box;
+    width: 400px;
+    height: auto;
+    margin: 0;
+    padding: 10px;
+    background-color: #0A192F;
+    color: #CCD6F6;
+}
+
+body
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h1
+{
+    text-align: center;
+    margin-top: 0;
+}
+
+/* INPUT styling */
+input.io
+{
+    background-color: #0A192F;
+    color:#CCD6F6;
+    height: 30px;
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    font-size: 24px;
+    border: 1px solid #CCD6F6;
+}
+
+input.io:hover
+{
+    cursor: pointer;
+}
+
+input.io::placeholder
+{
+    color:#7782a8;
+}
+
+input[type=checkbox]
+{
+    margin: 0;
+    padding: 0;
+    width: 24px;
+}
+
+input[type=number]
+{
+    text-align: center;
+}
+
+.output input
+{
+    color: red;
+}
+
+.output:hover
+{
+    cursor: pointer;
+}
+
+/* container of individual inputs */
+.cont
+{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+/* copy overall */
+.copied
+{
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    transition: display 500ms;
+}
+
+#submit:disabled
+{
+    cursor: default;
+    color: #7782a8;
+    border: 1px solid #7782a8;
+}
+
+#warning
+{
+    text-align: center;
+    font-size: 16px;
+    color: red;
+    display: none;
+}
+
+#warning-length
+{
+    text-align: center;
+    font-size: 16px;
+    color: red;
+    display: none;
+}
+
+#clipboard
+{
+    color:#CCD6F6;
+    width:24px;
+    height: auto;
+    position: absolute;
+    margin-top: 5px;
+    right: 25px;
+}
